@@ -1,0 +1,35 @@
+# YOLOv8 Accident Detection Model Dependencies
+
+# Core ML/DL frameworks
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer Vision
+opencv-python>=4.7.0
+opencv-contrib-python>=4.7.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+pillow>=9.5.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipython>=8.12.0
+notebook>=6.5.0
+
+# Additional utilities
+pyyaml>=6.0
+tqdm>=4.65.0
+scipy>=1.10.0
+
+# Image augmentation (used by YOLOv8)
+albumentations>=1.3.0
+
+# Web Application
+streamlit>=1.28.0
